@@ -45,6 +45,11 @@
 * Line 71: Adds padding of 0.5 rem to the top and bottom, and 1 rem to the left and right of the button text.
 * Line 72: Rounds the corners of the button, giving it a slightly rounded appearance.
 * Line 73: Sets the background color of the button to the value of the custom property --blue.
+* Line 76: Targets elements with the class .buttons in the HTML document.
+* Line 77: Makes the .buttons elements a flex container, allowing for flexible layout and alignment of its children.
+* Line 78: Aligns the items (children) of the flex container along the vertical axis, centering them vertically.
+* Line 79: Adds a top margin of 2 rem units to the .buttons elements. This creates space above the container.
+* Line 80: Adjusts the left margin of the .buttons elements by -0.5 rem units. This may be used for fine-tuning the positioning of the container.
 * Line :
 * Line :
 * Line :
@@ -118,6 +123,11 @@
 * Line :
 * Line :
 * Line :
+* Line :
+* Line :
+* Line :
+* Line :
+
 ```css
 1 body {
 2  margin: 0;
