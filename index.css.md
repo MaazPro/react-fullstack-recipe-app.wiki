@@ -59,6 +59,7 @@
 * Line 93: Adds a bottom margin of 1 rem unit to h4 elements. This creates space below the h4 element, separating it from the content below.
 * Line 94: Adds a top margin of 2 rem units to h4 elements. This creates space above the h4 element, separating it from the content above.
 * Line 97: Targets both (ordered list) and (unordered list) elements in the HTML document.
+* Line 98: Removes the default list styling from `<ol>` and `<ul>` elements.
 * Line 101:Targets all <li> (list item) elements in the HTML document.
 * Line 102: Sets the line height of the text content within <li> elements to 1.4 times the font size. This property affects the spacing between lines of text.
 * Line 105: Targets elements with the class .popup in the HTML document.
@@ -76,8 +77,8 @@
 * Line 124: limits the maximum width of the .popup-inner element to 480 pixels.
 * Line 125: Allows the content to be scrollable if it exceeds the dimensions of the .popup-inner element.
 * Line 126: Limits the maximum height of the .popup-inner element to the viewport height (100vh) minus 4 rem units. This helps ensure that the content is scrollable within the available space.
-* Line 129: Targets <h2> elements that are descendants of elements with the class .popup in the HTML document.
-* Line 130: Adds a bottom margin of 1 rem unit to <h2> elements inside the .popup container. This creates space below the <h2> element, separating it from the content below.
+* Line 129: Targets `<h2>` elements that are descendants of elements with the class .popup in the HTML document.
+* Line 130: Adds a bottom margin of 1 rem unit to `<h2>` elements inside the .popup container. This creates space below the `<h2>` element, separating it from the content below.
 * Line 133: Targets elements with the class .form-group in the HTML document.
 * Line 134: Adds a bottom margin of 1 rem unit to elements with the class .form-group. This creates space below these elements, separating them from the content below and providing vertical spacing.
 * Line 137: Targets elements with the class .form-group in the HTML document.
