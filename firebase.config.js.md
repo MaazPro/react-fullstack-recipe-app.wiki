@@ -1,6 +1,21 @@
 
 * Line 1: `initializeApp` is a function from the "firebase/app" module that initializes a Firebase app. It typically takes a configuration object with Firebase project settings (API keys, database URLs, etc.).
 * Line 2: `getFirestore` is a function from the "firebase/firestore" module that retrieves the Firestore instance associated with the initialized Firebase app. Firestore is a NoSQL database provided by Firebase.
+* Line 6: Defines a JavaScript object (firebaseConfig) containing the configuration settings for a Firebase project.
+* Line 7: A unique identifier that authenticates requests made to Firebase services on behalf of the project.
+* Line 8: Specifies the domain for authentication-related services. In this case, it's "react-recipe-5777d.firebaseapp.com".
+* Line 9: Identifies the Firebase project. In this case, it's "react-recipe-5777d".
+* Line 10: Specifies the default storage bucket for the Firebase project, used for storing files and data.
+* Line 11: A unique identifier used for Firebase Cloud Messaging (FCM) to send push notifications.
+* Line 12: A unique identifier for the Firebase project's web app. It's used to uniquely identify the app across Firebase services.
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
 * Line :
 * Line :
 * Line :
