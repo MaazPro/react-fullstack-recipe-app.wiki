@@ -1,4 +1,3 @@
-
 * Line 1: `initializeApp` is a function from the "firebase/app" module that initializes a Firebase app. It typically takes a configuration object with Firebase project settings (API keys, database URLs, etc.).
 * Line 2: `getFirestore` is a function from the "firebase/firestore" module that retrieves the Firestore instance associated with the initialized Firebase app. Firestore is a NoSQL database provided by Firebase.
 * Line 6: Defines a JavaScript object (firebaseConfig) containing the configuration settings for a Firebase project.
@@ -8,20 +7,10 @@
 * Line 10: Specifies the default storage bucket for the Firebase project, used for storing files and data.
 * Line 11: A unique identifier used for Firebase Cloud Messaging (FCM) to send push notifications.
 * Line 12: A unique identifier for the Firebase project's web app. It's used to uniquely identify the app across Firebase services.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 16: Uses the initializeApp function from the "firebase/app" module to create and initialize a Firebase app. The firebaseConfig object contains the configuration settings for the app.
+* Line 18: Uses the getFirestore function from the "firebase/firestore" module to obtain a reference to the Firestore database associated with the initialized Firebase app (app).
+* Line 20: Exports the Firestore database reference (db) for use in other parts of the application. This makes it accessible to other modules or components.
+
 ```javascript
 1 // Import the functions you need from the SDKs you need
 2 import { initializeApp } from "firebase/app";
