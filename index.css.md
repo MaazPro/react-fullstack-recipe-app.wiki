@@ -1,23 +1,26 @@
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 1- 2: Sets the margin of the body element to zero, removing any default margin that might be applied by browsers.
+* Line 3 - 7: Specifies the preferred font family for the text content inside the body. The list provides a fallback mechanism, attempting to use the first available font and moving down the list if the previous ones are not available.
+* Line 10: Defines the font family for code elements, which are typically used to display inline code snippets.
+* Line 11 - 12:
+    - Font Family List: The font-family property specifies a prioritized list of font family names to be applied to the code element.
+    - Font Fallback: If the preferred font "source-code-pro" is not available, it will attempt to use the next font in the list, and so on. The final fallback is the generic monospace font family.
+    - Specific Font Names: The specified fonts include "source-code-pro," followed by platform-specific monospaced fonts like Menlo, Monaco, Consolas, 'Courier New', and a generic monospace font.
+* Line 14: The :root pseudo-class is used to define custom properties (variables) that can be used throughout the stylesheet.
+* Line 15: --light is assigned the value #eee, representing a light background color.
+* Line 16: --dark is assigned the value #342F4E, representing a dark background color.
+* Line 17: --darker is assigned the value #262336, representing an even darker background color.
+* Line 18: --blue is assigned the value #61DAFB, representing a shade of blue.
+* Line 19: --crimson is assigned the value #DB3052, representing a shade of crimson or red.
+* Line 23: Ensures that there is no default margin around any HTML element. This can help in achieving a consistent layout.
+* Line 24: Ensures that there is no default padding inside any HTML element. This can help in achieving a consistent layout without unwanted spacing.
+* Line 25: Changes the box model to include the padding and border within the width and height of an element. This can simplify layout calculations.
+* Line 26: Specifies the preferred font family for text content. If 'Fira sans' is not available, it falls back to a generic sans-serif font.
+* Line 29: Targets the body element in the HTML document.
+* Line 30: Sets the background color of the body element to the value of the custom property --darker.
+* Line 33: Targets elements with the class .App in the HTML document.
+* Line 34: Sets the text color of elements with the class .App to the value of the custom property --light.
+* Line 35: Centers the text content horizontally within elements with the class .App.
+* Line 36: Adds a top padding of 4 rem units to elements with the class .App. This creates space at the top of the element's content.
 * Line :
 * Line :
 * Line :
