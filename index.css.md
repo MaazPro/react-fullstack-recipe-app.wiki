@@ -21,10 +21,10 @@
 * Line 34: Sets the text color of elements with the class .App to the value of the custom property --light.
 * Line 35: Centers the text content horizontally within elements with the class .App.
 * Line 36: Adds a top padding of 4 rem units to elements with the class .App. This creates space at the top of the element's content.
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 39:Targets all h1 elements in the HTML document.
+* Line 40:
+* Line 41:
+* Line 42:
 * Line :
 * Line :
 * Line :
