@@ -1,4 +1,4 @@
-```javascript
+
 * Line 1: `initializeApp` is a function from the "firebase/app" module that initializes a Firebase app. It typically takes a configuration object with Firebase project settings (API keys, database URLs, etc.).
 * Line 2: `getFirestore` is a function from the "firebase/firestore" module that retrieves the Firestore instance associated with the initialized Firebase app. Firestore is a NoSQL database provided by Firebase.
 * Line :
@@ -7,6 +7,7 @@
 * Line :
 * Line :
 * Line :
+```javascript
 1 // Import the functions you need from the SDKs you need
 2 import { initializeApp } from "firebase/app";
 3 import { getFirestore } from "firebase/firestore";
