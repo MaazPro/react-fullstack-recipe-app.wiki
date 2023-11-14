@@ -22,32 +22,29 @@
 * Line 35: Centers the text content horizontally within elements with the class .App.
 * Line 36: Adds a top padding of 4 rem units to elements with the class .App. This creates space at the top of the element's content.
 * Line 39:Targets all h1 elements in the HTML document.
-* Line 40:
-* Line 41:
-* Line 42:
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 40: font-size: 2.5rem; sets the font size of h1 elements to 2.5 rem units. This determines the size of the text.
+* Line 41: Text-transform: uppercase; transforms the text in h1 elements to uppercase, making all letters capitalized.
+* Line 42: Adds a bottom margin of 1 rem unit to h1 elements. This creates space below the h1 element, separating it from the content below.
+* Line 45: Targets elements with the class .recipes in the HTML document.
+* Line 46: Sets the layout of the .recipes elements to a grid container.
+* Line 47: Restricts the maximum width of the grid container to 1024 pixels.
+* Line 48: Sets margins for the .recipes elements. It has a top margin of 2 rem, centering horizontally (auto for left and right margins), and no bottom margin (0).
+* Line 49: Sets the grid columns. It uses the auto-fill keyword to create as many columns as can fit the container, with each column having a minimum size of 320 pixels and a maximum of 1fr (equal distribution of available space).
+* Line 50: Adds a gap of 1 rem between grid items, both horizontally and vertically.
+* Line 53: Targets elements with the class .recipe in the HTML document.
+* Line 54: Sets the background color of .recipe elements to the value of the custom property --dark.
+* Line 55: Adds 1 rem of padding to all sides of .recipe elements. This creates space between the content and the element's border.
+* Line 56: Rounds the corners of .recipe elements, giving them a slightly rounded appearance. The value of 0.5 rem determines the radius of the corners.
+* Line 57: Aligns the text content inside .recipe elements to the left.
+* Line 60: Targets all <button> elements in the HTML document.
+* Line 61 - 64: Appearance: none;, background: none;, border: none;, and outline: none; are used to remove default browser styling for buttons. This provides a clean slate for styling.
+* Line 65: Changes the mouse cursor to a pointer when hovering over the button, indicating that it is clickable.
+* Line 67: Sets the text color of the button to the value of the custom property --darker.
+* Line 68: Makes the text bold.
+* Line 69: Transforms the text in the button to uppercase, making all letters capitalized.
+* Line 71: Adds padding of 0.5 rem to the top and bottom, and 1 rem to the left and right of the button text.
+* Line 72: Rounds the corners of the button, giving it a slightly rounded appearance.
+* Line 73: Sets the background color of the button to the value of the custom property --blue.
 * Line :
 * Line :
 * Line :
