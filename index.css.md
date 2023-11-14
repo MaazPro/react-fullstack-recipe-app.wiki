@@ -50,83 +50,51 @@
 * Line 78: Aligns the items (children) of the flex container along the vertical axis, centering them vertically.
 * Line 79: Adds a top margin of 2 rem units to the .buttons elements. This creates space above the container.
 * Line 80: Adjusts the left margin of the .buttons elements by -0.5 rem units. This may be used for fine-tuning the positioning of the container.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 83: Targets <button> elements that are children of elements with the class .buttons in the HTML document.
+* Line 84: Sets the margin for the buttons. It applies 0 margin to the top and bottom and 0.5 rem margin to the left and right. This creates space between adjacent buttons.
+* Line 87: Targets <button> elements with the class .remove in the HTML document.
+* Line 88: Sets the text color of the .remove buttons to the value of the custom property --light.
+* Line 89: Sets the background color of the .remove buttons to the value of the custom property --crimson.
+* Line 92: Targets all h4 elements in the HTML document.
+* Line 93: Adds a bottom margin of 1 rem unit to h4 elements. This creates space below the h4 element, separating it from the content below.
+* Line 94: Adds a top margin of 2 rem units to h4 elements. This creates space above the h4 element, separating it from the content above.
+* Line 97: Targets both <ol> (ordered list) and <ul> (unordered list) elements in the HTML document.
+* Line 98: Removes the default list styling (such as bullets for unordered lists and numbers for ordered lists) from both <ol> and <ul> elements.
+* Line 101:Targets all <li> (list item) elements in the HTML document.
+* Line 102: Sets the line height of the text content within <li> elements to 1.4 times the font size. This property affects the spacing between lines of text.
+* Line 105: Targets elements with the class .popup in the HTML document.
+* Line 106: Positions the .popup element relative to the viewport, so it stays in the same place even when the page is scrolled.
+* Line 107 - 110: Ensures the .popup element covers the entire viewport.
+* Line 111: Sets the background color of the .popup with a semi-transparent black color (rgba), creating an overlay effect.
+* Line 112 - 114: display: flex;, align-items: center;, and justify-content: center; use Flexbox to vertically and horizontally center the content of the .popup element.
+* Line 115: Sets the stacking order of the .popup element, ensuring it appears above other elements on the page.
+* Line 116: Aligns the text content inside the .popup element to the left.
+* Line 119: Targets elements with the class .popup-inner in the HTML document.
+* Line 120: Sets the background color of the .popup-inner element to the value of the custom property --dark.
+* Line 121: Adds 1 rem of padding to all sides of the .popup-inner element. This creates space between the content and the element's border.
+* Line 122: Rounds the corners of the .popup-inner element, giving it a slightly rounded appearance.
+* Line 123: Ensures that the .popup-inner element spans the entire width of its container.
+* Line 124: limits the maximum width of the .popup-inner element to 480 pixels.
+* Line 125: Allows the content to be scrollable if it exceeds the dimensions of the .popup-inner element.
+* Line 126: Limits the maximum height of the .popup-inner element to the viewport height (100vh) minus 4 rem units. This helps ensure that the content is scrollable within the available space.
+* Line 129: Targets <h2> elements that are descendants of elements with the class .popup in the HTML document.
+* Line 130: Adds a bottom margin of 1 rem unit to <h2> elements inside the .popup container. This creates space below the <h2> element, separating it from the content below.
+* Line 133: Targets elements with the class .form-group in the HTML document.
+* Line 134: Adds a bottom margin of 1 rem unit to elements with the class .form-group. This creates space below these elements, separating them from the content below and providing vertical spacing.
+* Line 137: Targets elements with the class .form-group in the HTML document.
+* Line 138: Adds a bottom margin of 1 rem unit to elements with the class .form-group. This creates space below these elements, separating them from the content below and providing vertical spacing.
+* Line 141: Targets both <input> and <textarea> elements in the HTML document.
+* Line 142: Makes both input and textarea elements block-level, causing them to start on a new line and take up the full width available.
+* Line 143: Makes both elements fill the entire width of their container.
+* Line 144: Adds 0.5 rem of padding to all sides of both elements, providing space between the content and the element's border.
+* Line 145: Allows users to vertically resize the <textarea> element.
+* Line 146: Limits the maximum height of the <textarea> element to 200 pixels.
+* Line 147: Adds a bottom margin of 0.5 rem units to both input and textarea elements. This creates space below these elements, separating them from the next form element.
+* Line 150: Targets <label> elements that are descendants of elements with the class .form-group in the HTML document.
+* Line 151: Makes the selected <label> elements block-level, causing them to start on a new line and take up the full width available.
+* Line 152: Adds a bottom margin of 0.5 rem units to the selected <label> elements. This creates space below the labels, separating them from the content below and providing vertical spacing.
+* Line 155: Targets <button> elements that are descendants of elements with the class .form-group in the HTML document.
+* Line 156: Adds a top margin of 1 rem unit to the selected <button> elements. This creates space above the buttons, separating them from the content above and providing vertical spacing.
 
 ```css
 1 body {
