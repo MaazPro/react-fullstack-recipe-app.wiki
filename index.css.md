@@ -58,6 +58,7 @@
 * Line 92: Targets all h4 elements in the HTML document.
 * Line 93: Adds a bottom margin of 1 rem unit to h4 elements. This creates space below the h4 element, separating it from the content below.
 * Line 94: Adds a top margin of 2 rem units to h4 elements. This creates space above the h4 element, separating it from the content above.
+* Line 97: Targets both (ordered list) and (unordered list) elements in the HTML document.
 * Line 98: Removes the default list styling (such as bullets for unordered lists and numbers for ordered lists) from both <ol> and <ul> elements.
 * Line 101:Targets all <li> (list item) elements in the HTML document.
 * Line 102: Sets the line height of the text content within <li> elements to 1.4 times the font size. This property affects the spacing between lines of text.
