@@ -1,15 +1,22 @@
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 1: Imports the Firestore database reference (db) from the "firebase.config" module. This reference is likely initialized using the configuration object and Firebase initialization code.
+* Line 2: Imports React hooks (useState and useEffect) and Firestore functions from the Firebase Firestore module. These functions include collection, onSnapshot, doc, addDoc, and deleteDoc.
+* Line 4: Uses the collection function to get a reference to a Firestore collection. Replace "your_collection_name" with the actual name of your Firestore collection.
+* Line 5: Utilizes the onSnapshot function to set up a real-time snapshot listener for the specified Firestore collection. The callback function is called whenever there are changes in the collection.
+* Line 6: Uses the doc function to get a reference to a specific document within the Firestore collection. Replace "your_document_id" with the actual ID of the document.
+* Line 7: Uses the addDoc function to add a new document to the Firestore collection. newDoc is an object containing the data you want to store in the new document.
+* Line 8: Uses the deleteDoc function to delete a document from the Firestore collection. docRef is a reference to the document you want to delete.
+* Line 11:Defines a functional component named App.
+* Line 12:Initializes state for the component using the useState hook.
+   - recipes represents an array that will store recipe data.
+   - setRecipes is a function used to update the recipes state.
+* Line 13 - 18: Initializes state for a form using the useState hook.
+   - form represents the form data with properties title, desc, ingredients, and steps.
+   - setForm is a function used to update the form state.
+* Line 19: Initializes state for the component using the useState hook.
+   - popupActive represents a boolean value indicating whether a popup is active or not.
+   - setPopupActive is a function used to update the popupActive state.
+* Line 21: Creates a reference to a Firestore collection named "recipes."
+   - db is assumed to be a reference to the Firestore database, and the collection function is used to get a reference to a specific collection within that database.
 * Line :
 * Line :
 * Line :
