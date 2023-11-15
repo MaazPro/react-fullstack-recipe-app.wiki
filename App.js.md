@@ -78,7 +78,21 @@
 * Line 153: Renders a heading inside the popup with the text "Add a 
              new recipe."
 * Line 155 - 205: The provided React.js code represents a form for adding a new recipe. It includes input fields for the title, description, ingredients, and steps, with the ability to dynamically add more ingredients and steps. The form submission is handled by the handleSubmit function, and there is an option to close the form with a "Close" button.
-
+   - Form Element: The code starts with a form element that triggers the handleSubmit function on submission.
+   - Recipe Title Input: Creates an input field for the recipe title inside a form group.
+     Binds the value to form.title and updates it using the setForm function on input changes.
+   - Recipe Description Textarea: Includes a textarea for the recipe description within a form group.
+     Binds the value to form.desc and updates it using the setForm function on textarea changes.
+   - Ingredients Section: Displays a form group with a label for ingredients.
+     Maps over the form.ingredients array, rendering input fields for each ingredient.
+     Uses the handleIngredient function to update the form state when an ingredient input changes.
+     Includes a button (Add ingredient) triggering the handleIngredientCount function to dynamically add more ingredient input fields.
+   - Steps Section: Similar to the ingredients section, displays a form group with a label for steps.
+     Maps over the form.steps array, rendering textarea fields for each step.
+     Uses the handleStep function to update the form state when a step textarea changes.
+     Includes a button (Add step) triggering the handleStepCount function to dynamically add more step textarea fields.
+   - Form Submission and Closing Buttons: A form group with buttons at the bottom of the form. The Submit button triggers the form's submission.
+     The Close button, with a class "remove," closes the popup by setting popupActive to false.
 ```javascript
 1 import { db } from "./firebase.config"
 2 import { useState, useEffect } from "react"
