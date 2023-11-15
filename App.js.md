@@ -17,25 +17,55 @@
    - setPopupActive is a function used to update the popupActive state.
 * Line 21: Creates a reference to a Firestore collection named "recipes."
    - db is assumed to be a reference to the Firestore database, and the collection function is used to get a reference to a specific collection within that database.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 23 - 33:Updating State with Mapped Data.
+   - Uses the setRecipes function to update the state variable recipes.
+   - Maps over the documents in the snapshot and constructs an array of recipe objects.
+   - Each recipe object includes the document ID (id), a default viewing property set to false, and spread properties for the rest of the document 
+     data.
+* Line 35 - 47: Declares a function named handleView that takes an id parameter.
+   - Creates a shallow copy of the recipes array using the spread operator ([...recipes]).
+   - Iterates over each recipe object in the cloned recipesClone array.
+   - Checks if the current recipe's ID matches the provided id.
+   - If true, toggles the viewing property (from true to false or vice versa).
+   - If false, sets the viewing property to false.
+   - Uses the setRecipes function to update the state variable recipes with the modified recipesClone array.
+   - In summary, the handleView function is designed to toggle the viewing property for a specific recipe identified by its id. It ensures that 
+     only the selected recipe has its viewing property toggled to true, while all other recipes have their viewing properties set to false. This 
+     functionality is often used to control the visibility or "viewing" status of individual recipes in a list or grid.
+* Line 49: Declares a function named handleSubmit that takes an event (e) as a parameter.
+* Line 50: Prevents the default behavior of the form submission to 
+         avoid a page refresh.
+* Line 52 - 60: Form validation.
+   - Checks if any of the required form fields (title, desc, 
+      ingredients, steps) are empty.
+   - Displays an alert if any field is empty and stops further 
+     execution of the function using return.
+* Line 62: Uses the addDoc function to add a new document to the 
+           Firestore collection (recipesCollectionRef) with the data 
+           from the form (form).
+* Line 64 - 70: Uses the setForm function to reset the form state to 
+                its initial values, clearing the input fields.
+* Line 71: Uses the setPopupActive function to set the popupActive 
+           state to false, closing the popup or form.
+* Line 74: Declares a function named handleIngredient that takes an 
+           event (e) and an index (i) as parameters.
+* Line 75: Creates a shallow copy of the ingredients array in the 
+           form using the spread operator ([...form.ingredients]).
+* Line 77: Modifies the value at the specified index (i) in the cloned ingredientsClone array with the value from the event target.
+* Line 79: Updating Form State with Cloned Ingredients Array.
+    - Uses the setForm function to update the form state.
+    - The spread operator (...form) is used to include the existing 
+      properties of the form state, and ingredientsClone replaces 
+      the ingredients property.
+* Line 85: Declares a function named handleStep that takes an event 
+           (e) and an index (i) as parameters.
+* Line 86: Creates a shallow copy of the steps array in the form using the spread operator ([...form.steps]).
+* Line 88: Modifies the value at the specified index (i) in the cloned stepsClone array with the value from the event target.
+* Line 90: Updating Form State with Cloned Steps Array.
+   - Uses the setForm function to update the form state.
+   - The spread operator (...form) is used to include the existing 
+     properties of the form state, and stepsClone replaces the 
+     steps property.
 * Line :
 * Line :
 * Line :
